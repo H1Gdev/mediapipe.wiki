@@ -11,15 +11,15 @@ bazel build -c opt --config=android_arm64 mediapipe/examples/android/src/java/co
 adb install bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/$APP/$APP.apk
 ```
 
-## MediaPipe Android Archive Library
+## [MediaPipe Android Archive Library](https://mediapipe.readthedocs.io/en/latest/android_archive_library.html#mediapipe-android-archive-library)
 
 [mediapipe/docs/android_archive_library.md](https://github.com/google/mediapipe/blob/master/mediapipe/docs/android_archive_library.md)
 
-### Steps to build a MediaPipe AAR
+### [Steps to build a MediaPipe AAR](https://mediapipe.readthedocs.io/en/latest/android_archive_library.html#steps-to-build-a-mediapipe-aar)
 
 - added `--host_crosstool_top=@bazel_tools//tools/cpp:toolchain` option.
 
-### Steps to use a MediaPipe AAR in Android Studio with Gradle
+### [Steps to use a MediaPipe AAR in Android Studio with Gradle](https://mediapipe.readthedocs.io/en/latest/android_archive_library.html#steps-to-use-a-mediapipe-aar-in-android-studio-with-gradle)
 
 ```sh
 APP_ROOT=~/works/mediapipe_face_detection_aar_example
