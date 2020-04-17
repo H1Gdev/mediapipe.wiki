@@ -28,6 +28,7 @@ cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_e
 
 bazel build -c opt mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu:binary_graph
 
+# facedetectiongpu:binary_graph
 cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/facedetectiongpu.binarypb $APP_ROOT/app/src/main/assets/
 cp mediapipe/models/face_detection_front.tflite $APP_ROOT/app/src/main/assets/
 cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/assets/
