@@ -31,7 +31,7 @@ bazel build -c opt mediapipe/examples/android/src/java/com/google/mediapipe/apps
 
 # graph
 cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/facedetectiongpu.binarypb $APP_ROOT/app/src/main/assets/
-
+# model
 cp mediapipe/models/face_detection_front.tflite $APP_ROOT/app/src/main/assets/
 cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/assets/
 ```
