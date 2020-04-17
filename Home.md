@@ -19,3 +19,18 @@ adb install bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/a
 
 - [#609](https://github.com/google/mediapipe/issues/609)
 - [#608](https://github.com/google/mediapipe/issues/608)
+
+add `--host_crosstool_top=@bazel_tools//tools/cpp:toolchain` option.
+
+```sh
+bazel build -c opt --fat_apk_cpu=arm64-v8a,armeabi-v7a --host_crosstool_top=@bazel_tools//tools/cpp:toolchain //mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_example:mp_face_detection_aar
+
+APP_ROOT=~/works/mediapipe_face_detection_aar_example
+cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_example/mp_face_detection_aar.aar $APP_ROOT/app/libs/
+
+bazel build -c opt mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu:binary_graph
+
+cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/facedetectiongpu.binarypb $APP_ROOT/app/src/main/assets/
+cp mediapipe/models/face_detection_front.tflite $APP_ROOT/app/src/main/assets/
+cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/assets/
+```
