@@ -15,17 +15,15 @@ adb install bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/a
 
 [mediapipe/docs/android_archive_library.md](https://github.com/google/mediapipe/blob/master/mediapipe/docs/android_archive_library.md)
 
-### issues
+### Steps to build a MediaPipe AAR
 
-- ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
-- [#608](https://github.com/google/mediapipe/issues/608)
+- added `--host_crosstool_top=@bazel_tools//tools/cpp:toolchain` option.
 
-add `--host_crosstool_top=@bazel_tools//tools/cpp:toolchain` option.
+### Steps to use a MediaPipe AAR in Android Studio with Gradle
 
 ```sh
-bazel build -c opt --fat_apk_cpu=arm64-v8a,armeabi-v7a --host_crosstool_top=@bazel_tools//tools/cpp:toolchain //mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_example:mp_face_detection_aar
-
 APP_ROOT=~/works/mediapipe_face_detection_aar_example
+
 cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_example/mp_face_detection_aar.aar $APP_ROOT/app/libs/
 
 bazel build -c opt mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu:binary_graph
@@ -34,3 +32,9 @@ cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/faced
 cp mediapipe/models/face_detection_front.tflite $APP_ROOT/app/src/main/assets/
 cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/assets/
 ```
+[facedetectiongpu:binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/BUILD#L38-L43)
+
+### issues
+
+- ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
+- [#608](https://github.com/google/mediapipe/issues/608)
