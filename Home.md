@@ -17,7 +17,7 @@ adb install bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/a
 
 ### issues
 
-- [#609](https://github.com/google/mediapipe/issues/609)
+- ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
 - [#608](https://github.com/google/mediapipe/issues/608)
 
 add `--host_crosstool_top=@bazel_tools//tools/cpp:toolchain` option.
