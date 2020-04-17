@@ -26,14 +26,16 @@ APP_ROOT=~/works/mediapipe_face_detection_aar_example
 
 cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/aar_example/mp_face_detection_aar.aar $APP_ROOT/app/libs/
 
+# convert text graph(*.pbtxt) into binary graph(*.binarypb).
 bazel build -c opt mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu:binary_graph
 
-# facedetectiongpu:binary_graph
+# graph
 cp bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/facedetectiongpu.binarypb $APP_ROOT/app/src/main/assets/
+
 cp mediapipe/models/face_detection_front.tflite $APP_ROOT/app/src/main/assets/
 cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/assets/
 ```
-[facedetectiongpu:binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/BUILD#L38-L43)
+[facedetectiongpu:binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/BUILD#L38-L43) -> [face_detection:mobile_gpu_binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/graphs/face_detection/BUILD#L67-L72)
 
 ### issues
 
