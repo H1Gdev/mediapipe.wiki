@@ -7,8 +7,9 @@
 
 ```sh
 APP=facedetectiongpu
-bazel build -c opt --config=android_arm64 mediapipe/examples/android/src/java/com/google/mediapipe/apps/$APP
-adb install bazel-bin/mediapipe/examples/android/src/java/com/google/mediapipe/apps/$APP/$APP.apk
+APPLICATION_PATH=mediapipe/examples/android/src/java/com/google/mediapipe/apps/$APP
+bazel build -c opt --config=android_arm64 $APPLICATION_PATH
+adb install bazel-bin/$APPLICATION_PATH/$APP.apk
 ```
 
 ## [MediaPipe Android Archive Library](https://mediapipe.readthedocs.io/en/latest/android_archive_library.html#mediapipe-android-archive-library)
