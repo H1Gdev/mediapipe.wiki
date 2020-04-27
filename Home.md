@@ -38,6 +38,8 @@ cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/ass
 ```
 [facedetectiongpu:binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/examples/android/src/java/com/google/mediapipe/apps/facedetectiongpu/BUILD#L38-L43) -> [face_detection:mobile_gpu_binary_graph](https://github.com/google/mediapipe/blob/024f7bf0f1e74149ea92b942cf168ccddf317073/mediapipe/graphs/face_detection/BUILD#L67-L72)
 
+### [Protocol Buffers](https://developers.google.com/protocol-buffers)
+
 ### issues
 
 - ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
