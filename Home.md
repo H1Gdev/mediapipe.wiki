@@ -40,6 +40,8 @@ cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/ass
 
 ### [Protocol Buffers](https://developers.google.com/protocol-buffers)
 
+- `.proto` files
+
 ### issues
 
 - ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
