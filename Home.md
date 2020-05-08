@@ -46,3 +46,5 @@ cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/ass
 
 - ~~[#609](https://github.com/google/mediapipe/issues/609)~~ merged!
 - [#608](https://github.com/google/mediapipe/issues/608)
+
+https://github.com/google/mediapipe/blob/master/third_party/opencv_android.BUILD
