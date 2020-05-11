@@ -50,3 +50,9 @@ cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/ass
 - [#608](https://github.com/google/mediapipe/issues/608)
 
 https://github.com/google/mediapipe/blob/master/third_party/opencv_android.BUILD
+
+## [Bazel](https://bazel.build/)
+
+- `bazel build`
+- `bazel info`
+- `bazel query`
