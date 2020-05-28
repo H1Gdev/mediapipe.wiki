@@ -12,7 +12,7 @@ bazel build -c opt --config=android_arm64 $APPLICATION_PATH
 adb install bazel-bin/$APPLICATION_PATH/$APP.apk
 ```
 
-## [Using MediaPipe with Gradle](https://mediapipe.readthedocs.io/en/latest/building_examples.html#android)
+## [Using MediaPipe with Gradle](https://mediapipe.readthedocs.io/en/latest/building_examples.html#option-2-build-with-bazel-in-android-studio)
 
 ## [MediaPipe Android Archive Library](https://mediapipe.readthedocs.io/en/latest/android_archive_library.html#mediapipe-android-archive-library)
 
