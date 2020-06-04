@@ -4,13 +4,17 @@
 - [Docs](https://mediapipe.readthedocs.io/)
 - [MediaPipe Visualizer](https://viz.mediapipe.dev/)
 
-## [Bazel](https://bazel.build/)
+## Graph
+
+## Related Technology
+
+### [Bazel](https://bazel.build/)
 
 build tool.
 
 - [GitHub](https://github.com/bazelbuild/bazel)
 - [Docs](https://docs.bazel.build/)
 
-## [Protocol Buffers](https://developers.google.com/protocol-buffers)
+### [Protocol Buffers](https://developers.google.com/protocol-buffers)
 
 serializing structured data.
