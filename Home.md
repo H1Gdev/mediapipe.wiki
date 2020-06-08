@@ -11,6 +11,7 @@
 - [CalculatorBase](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_base.h)
 - [CalculatorContract](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_contract.h)
 - [CalculatorContext](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_context.h)
+- [REGISTER_CALCULATOR](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_registry.h)
 
 ### Stream
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
