@@ -34,6 +34,8 @@
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
 - [OutputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_shard.h)
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
+- [InputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_handler.h)
+- [OutputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h)
 
 ## Related Technology
 
