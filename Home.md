@@ -13,6 +13,10 @@
 - [CalculatorContext](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_context.h)
 - [REGISTER_CALCULATOR](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_registry.h)
 
+#### Options (using [Protocol Buffers](https://developers.google.com/protocol-buffers))
+
+- [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
+
 ### Stream
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
 - [OutputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_shard.h)
