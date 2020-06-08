@@ -8,12 +8,11 @@
 
 ### Calculator
 
-#### Calculator
 - [CalculatorBase](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_base.h)
 - [CalculatorContract](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_contract.h)
 - [CalculatorContext](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_context.h)
 
-#### Stream
+### Stream
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
 - [OutputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_shard.h)
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
