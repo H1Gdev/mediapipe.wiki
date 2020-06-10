@@ -49,3 +49,7 @@ build tool.
 ### [Protocol Buffers](https://developers.google.com/protocol-buffers)
 
 serializing structured data.
+
+### [glog](https://github.com/google/glog)
+
+Google logging module.
