@@ -53,3 +53,5 @@ serializing structured data.
 ### [glog](https://github.com/google/glog)
 
 Google logging module.
+
+- [Docs](https://github.com/google/glog/blob/master/doc/glog.html)
