@@ -38,6 +38,10 @@
 - [InputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_handler.h)
 - [OutputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h)
 
+### Format
+
+- [ImageFrame](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/image_frame.h)
+
 ### Status
 
 - [Status](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/status.h)
