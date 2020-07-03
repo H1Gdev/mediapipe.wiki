@@ -6,12 +6,12 @@
 
 ## Environment
 
-- [Install](https://github.com/google/mediapipe/blob/master/mediapipe/docs/install.md)
+- [Install](https://github.com/google/mediapipe/blob/master/docs/getting_started/install.md)
 
 ### Android
 
-- [Building Examples](https://github.com/google/mediapipe/blob/master/mediapipe/docs/building_examples.md#android)
-- [Android Archive Library](https://github.com/google/mediapipe/blob/master/mediapipe/docs/android_archive_library.md)
+- [Building Examples](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#android)
+- [Android Archive Library](https://github.com/google/mediapipe/blob/master/docs/getting_started/android_archive_library.md)
 
 ## Graph
 
