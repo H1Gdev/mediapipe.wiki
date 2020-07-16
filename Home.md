@@ -69,6 +69,10 @@ Google logging module.
 
 - [Docs](https://github.com/google/glog/blob/master/doc/glog.html)
 
+### [Googletest](https://github.com/google/googletest)
+
+Google Testing and Mocking Framework.
+
 ### [Abseil](https://abseil.io/)
 
 C++ common libraries.
