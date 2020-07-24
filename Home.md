@@ -35,10 +35,19 @@
 
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
 - [OutputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_shard.h)
-- [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
-	- [MakePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h#L303)
 - [InputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_handler.h)
 - [OutputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h)
+
+### Packet
+
+- [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
+	- [MakePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h#L303)
+
+#### Side Packet
+
+- [OutputSidePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_side_packet.h)
+- [PacketSet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet_set.h)
+- [OutputSidePacketSet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet_set.h)
 
 ### Format
 
