@@ -31,6 +31,11 @@
 
 - [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
 
+#### Side Packet
+
+- [ConstantSidePacketCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/constant_side_packet_calculator.cc)
+- [SidePacketToStreamCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/side_packet_to_stream_calculator.cc)
+
 ### Stream
 
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
