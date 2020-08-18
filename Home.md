@@ -1,7 +1,7 @@
 # [MediaPipe](https://mediapipe.dev/)
 
 - [GitHub](https://github.com/google/mediapipe)
-- [Docs](https://mediapipe.readthedocs.io/)
+- [Docs](https://google.github.io/mediapipe/)
 - [MediaPipe Visualizer](https://viz.mediapipe.dev/)
 
 ## Environment
