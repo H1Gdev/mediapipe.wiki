@@ -12,7 +12,7 @@
 
 - [Android](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#android)
 	- [Build with Bazel in Android Studio](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#option-2-build-with-bazel-in-android-studio)
-		- [/path/to/mediapipe/BUILD](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD)
+		- `/path/to/mediapipe/BUILD` is [here](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD)
 - [Android Archive Library](https://github.com/google/mediapipe/blob/master/docs/getting_started/android_archive_library.md)
 
 ## Graph
