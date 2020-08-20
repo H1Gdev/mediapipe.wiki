@@ -11,8 +11,8 @@
 ### Android
 
 - [Android](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#android)
-	- [Build with Bazel in Android Studio](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#option-2-build-with-bazel-in-android-studio)
-		- `/path/to/mediapipe/BUILD` is [here](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD).
+  - [Build with Bazel in Android Studio](https://github.com/google/mediapipe/blob/master/docs/getting_started/building_examples.md#option-2-build-with-bazel-in-android-studio)
+    - `/path/to/mediapipe/BUILD` is [here](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD).
 - [Android Archive Library](https://github.com/google/mediapipe/blob/master/docs/getting_started/android_archive_library.md)
 
 ## Graph
@@ -48,7 +48,7 @@
 ### Packet
 
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
-	- [MakePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h#L303)
+  - [MakePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h#L303)
 
 #### Side Packet
 
