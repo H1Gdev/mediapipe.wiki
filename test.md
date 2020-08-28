@@ -26,3 +26,9 @@ bazel-mediapipe/external/com_google_protobuf/src/google/protobuf/stubs/common.h:
 $ protoc --version
 libprotoc 2.6.1
 ```
+
+```sh
+$ cd bazel-out/host/bin/external/com_google_protobuf
+$ ./protoc --version
+libprotoc 3.11.4
+```
