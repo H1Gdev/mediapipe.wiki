@@ -1,0 +1,13 @@
+```sh
+$ bazel test -c opt //mediapipe/calculators/core:add_header_calculator_test
+```
+
+```txt
+exec ${PAGER:-/usr/bin/less} "$0" || exit 1
+Executing tests from //mediapipe/calculators/core:add_header_calculator_test
+-----------------------------------------------------------------------------
+[libprotobuf FATAL external/com_google_protobuf/src/google/protobuf/stubs/common.cc:87] This program was compiled against version 2.6.1 of the Protocol Buffer runtime library, which is not compatible with the installed version (3.11.4).  Contact the program author for an update.  If you compiled the program yourself, make sure that your headers are from the same version of Protocol Buffers as your link-time library.  (Version verification failed in "/build/mir-O8_xaj/mir-0.26.3+16.04.20170605/obj-x86_64-linux-gnu/src/protobuf/mir_protobuf.pb.cc".)
+terminate called after throwing an instance of 'google::protobuf::FatalException'
+  what():  This program was compiled against version 2.6.1 of the Protocol Buffer runtime library, which is not compatible with the installed version (3.11.4).  Contact the program author for an update.  If you compiled the program yourself, make sure that your headers are from the same version of Protocol Buffers as your link-time library.  (Version verification failed in "/build/mir-O8_xaj/mir-0.26.3+16.04.20170605/obj-x86_64-linux-gnu/src/protobuf/mir_protobuf.pb.cc".)
+external/bazel_tools/tools/test/test-setup.sh: line 310:    14 Aborted                 (core dumped) "${TEST_PATH}" "$@" 2>&1
+```
