@@ -17,6 +17,11 @@ external/bazel_tools/tools/test/test-setup.sh: line 310:    14 Aborted          
 - `GOOGLE_PROTOBUF_VERSION` is `3.11.4`
 - `3.11.4` is `/build/mir-O8_xaj/mir-0.26.3+16.04.20170605/obj-x86_64-linux-gnu/src/protobuf/mir_protobuf.pb.cc`
 
+bazel-mediapipe/external/com_google_protobuf/src/google/protobuf/stubs/common.h:84:
+```c
+#define GOOGLE_PROTOBUF_VERSION 3011004
+```
+
 ```sh
 $ protoc --version
 libprotoc 2.6.1
