@@ -53,6 +53,27 @@ cp mediapipe/models/face_detection_front_labelmap.txt $APP_ROOT/app/src/main/ass
 
 https://github.com/google/mediapipe/blob/master/third_party/opencv_android.BUILD
 
+### debug using android studio
+
+- [#608](https://github.com/google/mediapipe/issues/608)
+- [#648](https://github.com/google/mediapipe/issues/648)
+
+Check points
+- `Edit Configurations`
+  ```
+  -c dbg
+  --strip=never
+  --config=android_arm64
+  --sandbox_debug
+  -s
+  ```
+- check `Enable native debugging`
+- uncheck `Use mobile-install`
+- select `Do not launch Activity`
+- [File]-[Profile or debug APK]
+
+not link symbol to source file...
+
 ## [Bazel](https://bazel.build/)
 
 - `bazel build`
