@@ -31,6 +31,8 @@ static const int kMinHeaderVersionForLibrary = 3011000;
 ```sh
 $ protoc --version
 libprotoc 2.6.1
+$ which protoc
+/usr/bin/protoc
 ```
 
 ```sh
