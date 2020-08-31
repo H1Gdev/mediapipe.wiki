@@ -34,8 +34,6 @@ $ ./protoc --version
 libprotoc 3.11.4
 ```
 
-`/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3`
-
 ```sh
 $ protoc --version
 libprotoc 2.6.1
@@ -44,3 +42,22 @@ $ which protoc
 ```
 
 `/usr/include/google/protobuf`
+
+`/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3`
+
+```sh
+	libEGL.so.1 => /usr/lib/x86_64-linux-gnu/mesa-egl/libEGL.so.1 (0x00007f5c95137000)
+	libmirclient.so.9 => /usr/lib/x86_64-linux-gnu/libmirclient.so.9 (0x00007f5c92bd0000)
+	libmirprotobuf.so.3 => /usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3 (0x00007f5c9167b000)
+
+	/usr/lib/x86_64-linux-gnu/mesa-egl/libEGL.so.1:
+		libmirclient.so.9 (MIR_CLIENT_9) => /usr/lib/x86_64-linux-gnu/libmirclient.so.9
+		libmirclient.so.9 (MIR_CLIENT_0.26) => /usr/lib/x86_64-linux-gnu/libmirclient.so.9
+		libmirclient.so.9 (MIR_CLIENT_0.26.1) => /usr/lib/x86_64-linux-gnu/libmirclient.so.9
+		libmirclient.so.9 (MIR_CLIENT_DETAIL_private_buffer_semantics) => /usr/lib/x86_64-linux-gnu/libmirclient.so.9
+	/usr/lib/x86_64-linux-gnu/libmirclient.so.9:
+		libmirprotobuf.so.3 (MIR_PROTOBUF_0.22) => /usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3
+		libmirprotobuf.so.3 (MIR_PROTOBUF_0.26) => /usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3
+		libmirprotobuf.so.3 (MIR_PROTOBUF_3) => /usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3
+	/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3:
+```
