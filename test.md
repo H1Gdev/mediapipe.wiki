@@ -29,14 +29,16 @@ static const int kMinHeaderVersionForLibrary = 3011000;
 ```
 
 ```sh
+$ cd bazel-out/host/bin/external/com_google_protobuf
+$ ./protoc --version
+libprotoc 3.11.4
+```
+
+```sh
 $ protoc --version
 libprotoc 2.6.1
 $ which protoc
 /usr/bin/protoc
 ```
 
-```sh
-$ cd bazel-out/host/bin/external/com_google_protobuf
-$ ./protoc --version
-libprotoc 3.11.4
-```
+`/usr/include/google/protobuf`
