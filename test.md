@@ -14,6 +14,7 @@ external/bazel_tools/tools/test/test-setup.sh: line 310:    14 Aborted          
 
 `bazel-mediapipe/external/com_google_protobuf/src/google/protobuf/stubs/common.cc:87`
 - `headerVersion` is `2.6.1`
+- `kMinHeaderVersionForLibrary` is `3.11.0`
 - `GOOGLE_PROTOBUF_VERSION` is `3.11.4`
 - `3.11.4` is `/build/mir-O8_xaj/mir-0.26.3+16.04.20170605/obj-x86_64-linux-gnu/src/protobuf/mir_protobuf.pb.cc`
 
