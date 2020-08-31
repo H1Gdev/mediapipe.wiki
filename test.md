@@ -23,6 +23,11 @@ bazel-mediapipe/external/com_google_protobuf/src/google/protobuf/stubs/common.h:
 #define GOOGLE_PROTOBUF_VERSION 3011004
 ```
 
+bazel-mediapipe/external/com_google_protobuf/src/google/protobuf/stubs/common.h:92
+```c
+static const int kMinHeaderVersionForLibrary = 3011000;
+```
+
 ```sh
 $ protoc --version
 libprotoc 2.6.1
