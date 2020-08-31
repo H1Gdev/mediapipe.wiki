@@ -42,3 +42,6 @@ $ which protoc
 ```
 
 `/usr/include/google/protobuf`
+
+
+`/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3`
