@@ -61,3 +61,9 @@ $ which protoc
 		libmirprotobuf.so.3 (MIR_PROTOBUF_3) => /usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3
 	/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3:
 ```
+
+```sh
+$ apt show libegl1-mesa-dev
+Depends: libegl1-mesa (= 18.0.5-0ubuntu0~16.04.1), libwayland-egl1-mesa (= 18.0.5-0ubuntu0~16.04.1), libdrm-dev (>= 2.4.74), x11proto-dri2-dev (>= 2.6), x11proto-gl-dev (>= 1.4.14), libx11-dev, libxext-dev, libxxf86vm-dev, libxdamage-dev, libxfixes-dev, libxcb-glx0-dev, libxcb-dri2-0-dev, libxcb-dri3-dev, libxcb-present-dev, libxcb-sync-dev, libxshmfence-dev, libx11-xcb-dev, libwayland-dev (>= 1.11.0), libmirclient-dev (>= 0.26.2)
+Homepage: https://mesa3d.org/
+```
