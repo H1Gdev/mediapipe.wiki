@@ -34,6 +34,8 @@ $ ./protoc --version
 libprotoc 3.11.4
 ```
 
+`/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3`
+
 ```sh
 $ protoc --version
 libprotoc 2.6.1
@@ -42,6 +44,3 @@ $ which protoc
 ```
 
 `/usr/include/google/protobuf`
-
-
-`/usr/lib/x86_64-linux-gnu/libmirprotobuf.so.3`
