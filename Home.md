@@ -2,7 +2,7 @@
 
 - [GitHub](https://github.com/google/mediapipe)
 - [Docs](https://google.github.io/mediapipe/)
-- [MediaPipe Visualizer](https://viz.mediapipe.dev/)
+- [MediaPipe Visualizer](https://viz.mediapipe.dev/) (use in [Chrome](https://www.google.com/chrome/))
 
 ## Environment
 
