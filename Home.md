@@ -15,6 +15,10 @@
     - `/path/to/mediapipe/BUILD` is [here](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD).
 - [Android Archive Library](https://github.com/google/mediapipe/blob/master/docs/getting_started/android_archive_library.md)
 
+### Python
+
+- [PyPI](https://pypi.org/project/mediapipe/)
+
 ## Graph
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
