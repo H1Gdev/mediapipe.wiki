@@ -23,6 +23,9 @@
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
 - [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto)
+
+### Subgraph
+
 - [Subgraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/subgraph.h)
 
 ### Calculator
