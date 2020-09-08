@@ -22,7 +22,7 @@
 ## Graph
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
-- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#221)
+- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L221)
 
 ### Subgraph
 
