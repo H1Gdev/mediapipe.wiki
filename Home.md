@@ -36,9 +36,9 @@
 - [REGISTER_CALCULATOR](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_registry.h)
 - [Errors](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/canonical_errors.h)
 
-#### Options (using [Protocol Buffers](https://developers.google.com/protocol-buffers))
+#### Options (using [Protocol Buffers](#protocol-buffers))
 
-- [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto) ([Protocol Buffers](#protocol-buffers))
+- [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
 
 #### Side Packet
 
