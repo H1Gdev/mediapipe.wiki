@@ -22,7 +22,7 @@
 ## Graph
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
-- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto)
+- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#221)
 
 ### Subgraph
 
@@ -98,6 +98,7 @@ serializing structured data.
 Google logging module.
 
 - [Docs](https://github.com/google/glog/blob/master/doc/glog.html)
+- [LOG LINE PREFIX FORMAT](https://github.com/google/glog/blob/master/src/glog/logging.h.in#L279)
 
 ### [Googletest](https://github.com/google/googletest)
 
