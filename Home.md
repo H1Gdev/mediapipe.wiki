@@ -22,7 +22,7 @@
 ## Graph
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
-- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L221)
+- [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L221) ([Protocol Buffers](#protocol-buffers))
 
 ### Subgraph
 
@@ -38,7 +38,7 @@
 
 #### Options (using [Protocol Buffers](https://developers.google.com/protocol-buffers))
 
-- [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
+- [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto) ([Protocol Buffers](#protocol-buffers))
 
 #### Side Packet
 
