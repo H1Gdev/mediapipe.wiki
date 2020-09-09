@@ -55,6 +55,10 @@
 - [ConstantSidePacketCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/constant_side_packet_calculator.cc)
 - [SidePacketToStreamCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/side_packet_to_stream_calculator.cc)
 
+#### GPU
+
+- [GlCalculatorHelper](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gl_calculator_helper.h)
+
 ### Stream
 
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
