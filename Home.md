@@ -30,6 +30,14 @@
 
 - [Subgraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/subgraph.h)
 
+#### Executor
+
+- [ExecutorConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L35) ([Protocol Buffers](#protocol-buffers))
+- [Executor](https://github.com/google/mediapipe/blob/master/mediapipe/framework/executor.h)
+- [ThreadPoolExecutor](https://github.com/google/mediapipe/blob/master/mediapipe/framework/thread_pool_executor.h)
+  - [ThreadPoolExecutorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/thread_pool_executor.proto) ([Protocol Buffers](#protocol-buffers))
+  - [ThreadPool](https://github.com/google/mediapipe/blob/master/mediapipe/framework/port/threadpool.h)
+
 ### Calculator
 
 - [CalculatorBase](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_base.h)
