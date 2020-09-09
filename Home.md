@@ -19,12 +19,14 @@
 
 - [PyPI](https://pypi.org/project/mediapipe/)
 
-## Graph
+## Framework
+
+### Graph
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
 - [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L221) ([Protocol Buffers](#protocol-buffers))
 
-### Subgraph
+#### Subgraph
 
 - [Subgraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/subgraph.h)
 
