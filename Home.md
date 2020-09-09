@@ -57,7 +57,7 @@
 
 #### GPU
 
-- [GlCalculatorHelper](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gl_calculator_helper.h)
+- [GlCalculatorHelper](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gl_calculator_helper.h) (use **PImpl** design)
 
 ### Stream
 
