@@ -63,8 +63,15 @@
 
 - [InputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_shard.h)
 - [OutputStreamShard](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_shard.h)
+
+#### Stream Handler
+
 - [InputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_handler.h)
+- [InputStreamHandlerConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler.proto#L30) ([Protocol Buffers](#protocol-buffers))
+- [REGISTER_INPUT_STREAM_HANDLER](https://github.com/google/mediapipe/blob/master/mediapipe/framework/input_stream_handler.h#L321)
 - [OutputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h)
+- [OutputStreamHandlerConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler.proto#L40) ([Protocol Buffers](#protocol-buffers))
+- [REGISTER_OUTPUT_STREAM_HANDLER](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h#L206)
 
 ### Packet
 
