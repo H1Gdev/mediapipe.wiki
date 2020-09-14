@@ -38,6 +38,11 @@
   - [ThreadPoolExecutorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/thread_pool_executor.proto) ([Protocol Buffers](#protocol-buffers))
   - [ThreadPool](https://github.com/google/mediapipe/blob/master/mediapipe/framework/port/threadpool.h)
 
+#### [Stream Handler](#)
+
+- [InputStreamHandlerConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler.proto#L30) ([Protocol Buffers](#protocol-buffers))
+- [OutputStreamHandlerConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler.proto#L40) ([Protocol Buffers](#protocol-buffers))
+
 ### Calculator
 
 - [CalculatorBase](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_base.h)
