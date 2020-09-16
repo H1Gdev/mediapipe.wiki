@@ -79,3 +79,14 @@ not link symbol to source file...
 - `bazel build`
 - `bazel info`
 - `bazel query`
+
+# Memo
+
+GPU thread.
+```
+options: {
+    [mediapipe.GlContextOptions.ext]: {
+        gl_context_name: 'test'
+    }
+}
+```
