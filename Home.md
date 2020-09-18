@@ -25,6 +25,7 @@
 
 - [CalculatorGraph](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_graph.h)
 - [CalculatorGraphConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L221) ([Protocol Buffers](#protocol-buffers))
+- [CalculatorNode](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_node.h)
 
 #### Subgraph
 
