@@ -83,8 +83,7 @@
 
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h)
   - [MakePacket](https://github.com/google/mediapipe/blob/master/mediapipe/framework/packet.h#L303)
-- [Timestamp](https://github.com/google/mediapipe/blob/master/mediapipe/framework/timestamp.h)
-  - `Unset() < Unstarted() < PreStream() < Min() < Timestamp(0) < Max() < PostStream() < OneOverPostStream() < Done()`
+- [Timestamp](https://github.com/google/mediapipe/blob/master/mediapipe/framework/timestamp.h) (`Unset() < Unstarted() < PreStream() < Min() < Timestamp(0) < Max() < PostStream() < OneOverPostStream() < Done()`)
 
 #### Side Packet
 
