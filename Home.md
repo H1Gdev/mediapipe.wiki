@@ -107,6 +107,7 @@
 
 - [FrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/FrameProcessor.java)
 - [ExternalTextureConverter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/ExternalTextureConverter.java)
+  - Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
 
 ## Related Technology
 
