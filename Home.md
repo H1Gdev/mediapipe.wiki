@@ -99,6 +99,10 @@
 - [GpuBuffer](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gpu_buffer.h)
 - [Matrix](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/matrix.h)
 
+#### Header
+
+- [VideoHeader](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/video_stream_header.h)
+
 ### Status
 
 - [Status](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/status.h)
