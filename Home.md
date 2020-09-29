@@ -50,7 +50,6 @@
 - [CalculatorContract](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_contract.h)
 - [CalculatorContext](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_context.h)
 - [REGISTER_CALCULATOR](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_registry.h)
-- [Errors](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/canonical_errors.h)
 
 #### Options (using [Protocol Buffers](#protocol-buffers))
 
@@ -106,6 +105,7 @@
 ### Status
 
 - [Status](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/status.h)
+- [Errors](https://github.com/google/mediapipe/blob/master/mediapipe/framework/deps/canonical_errors.h)
 
 ### Android
 
