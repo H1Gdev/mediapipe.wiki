@@ -55,6 +55,10 @@
 
 - [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
 
+#### [Calculators](https://github.com/google/mediapipe/tree/master/mediapipe/calculators)
+
+- [FlowLimiterCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/flow_limiter_calculator.cc) or [PacketThinnerCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/packet_thinner_calculator.cc)
+
 #### GPU
 
 - [GlCalculatorHelper](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gl_calculator_helper.h) (use **PImpl** design)
@@ -72,7 +76,10 @@
 - [OutputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h)
 - [OutputStreamHandlerConfig](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler.proto#L40) ([Protocol Buffers](#protocol-buffers))
 - [REGISTER_OUTPUT_STREAM_HANDLER](https://github.com/google/mediapipe/blob/master/mediapipe/framework/output_stream_handler.h#L206)
-- [stream handlers](https://github.com/google/mediapipe/tree/master/mediapipe/framework/stream_handler)
+
+##### [Stream Handlers](https://github.com/google/mediapipe/tree/master/mediapipe/framework/stream_handler)
+
+- [BarrierInputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler/barrier_input_stream_handler.cc) vs. [ImmediateInputStreamHandler](https://github.com/google/mediapipe/blob/master/mediapipe/framework/stream_handler/immediate_input_stream_handler.cc)
 
 ### Packet
 
