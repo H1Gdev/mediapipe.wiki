@@ -99,6 +99,7 @@
 - [ImageFrame](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/image_frame.h)
 - [GpuBuffer](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gpu_buffer.h)
 - [Matrix](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/matrix.h)
+- [Detection](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/detection.proto)
 
 #### Header
 
