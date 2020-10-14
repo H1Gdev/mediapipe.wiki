@@ -7,6 +7,7 @@
 ## Environment
 
 - [Install](https://github.com/google/mediapipe/blob/master/docs/getting_started/install.md)
+  - [Install Bazel on Ubuntu](https://github.com/bazelbuild/bazel/issues/5274)
 
 ### Android
 
