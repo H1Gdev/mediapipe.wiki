@@ -122,7 +122,7 @@
 - [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/Packet.java)
   - [PacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/PacketGetter.java)
-    - cannot get `enum`(C) value as `int`(Java).
+    - cannot get `enum`(C) value as `int`(Java)
   - [AndroidPacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketGetter.java)
 
 ## Related Technology
