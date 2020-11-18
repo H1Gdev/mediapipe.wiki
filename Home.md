@@ -59,6 +59,8 @@
 #### [Calculators](https://github.com/google/mediapipe/tree/master/mediapipe/calculators)
 
 - [FlowLimiterCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/flow_limiter_calculator.cc) or [PacketThinnerCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/packet_thinner_calculator.cc)
+- [ConcatenateVectorCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/concatenate_vector_calculator.cc)
+  - empty packet to empty vector.
 
 #### GPU
 
