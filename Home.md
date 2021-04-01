@@ -16,6 +16,25 @@
     - `/path/to/mediapipe/BUILD` is [here](https://github.com/google/mediapipe/blob/master/mediapipe/BUILD).
 - [Android Archive Library](https://github.com/google/mediapipe/blob/master/docs/getting_started/android_archive_library.md)
 
+#### Patch
+
+- For execute in Android 8.1(API Level 27) and earlier.
+
+```diff
+diff --git a/WORKSPACE b/WORKSPACE
+index 95da437..ef3852d 100644
+--- a/WORKSPACE
++++ b/WORKSPACE
+@@ -241,6 +241,7 @@ http_archive(
+ # You may run setup_android.sh to install Android SDK and NDK.
+ android_ndk_repository(
+     name = "androidndk",
++    api_level= 27,
+ )
+ 
+ android_sdk_repository(
+```
+
 ### Python
 
 - [PyPI](https://pypi.org/project/mediapipe/)
