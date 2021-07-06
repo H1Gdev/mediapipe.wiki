@@ -78,6 +78,7 @@ index 95da437..ef3852d 100644
 #### [Calculators](https://github.com/google/mediapipe/tree/master/mediapipe/calculators)
 
 - [FlowLimiterCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/flow_limiter_calculator.cc) or [PacketThinnerCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/packet_thinner_calculator.cc)
+- [BeginLoopCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/begin_loop_calculator.h) - [EndLoopCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/end_loop_calculator.h) or [PreviousLoopbackCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/previous_loopback_calculator.cc)
 - [OpenCvImageEncoderCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/image/opencv_image_encoder_calculator.cc) requires [OpenCV 4 Android SDK](https://github.com/google/mediapipe/issues/713#issuecomment-630308108)
 
 #### GPU
