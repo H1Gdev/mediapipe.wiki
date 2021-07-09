@@ -75,6 +75,26 @@ index 95da437..ef3852d 100644
 
 - [CalculatorOptions](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator_options.proto)
 
+  - [options](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L268)
+  ```pb
+  options: {
+    [mediapipe.MyCalculatorOptions.ext] {
+      field_needed_by_my_calculator: "aaa"
+      another_field: 0
+    }
+  }
+  ```
+
+  - [node_options](https://github.com/google/mediapipe/blob/master/mediapipe/framework/calculator.proto#L273) (any type)
+  ```pb
+  node_options: {
+    [type.googleapis.com/mediapipe.MyCalculatorOptions] {
+      field_needed_by_my_calculator: "aaa"
+      another_field: 0
+    }
+  }
+  ```
+
 #### [Calculators](https://github.com/google/mediapipe/tree/master/mediapipe/calculators)
 
 - [FlowLimiterCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/flow_limiter_calculator.cc) or [PacketThinnerCalculator](https://github.com/google/mediapipe/blob/master/mediapipe/calculators/core/packet_thinner_calculator.cc)
