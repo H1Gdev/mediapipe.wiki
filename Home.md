@@ -157,15 +157,26 @@ index 95da437..ef3852d 100644
 
 ### Android
 
-- [FrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/FrameProcessor.java)
-- [TextureFrameConsumer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameConsumer.java)
-- [ExternalTextureConverter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/ExternalTextureConverter.java)
-  - Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
-- [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
 - [Packet](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/Packet.java)
   - [PacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/PacketGetter.java)
     - cannot get `enum`(C) value as `int`(Java)
   - [AndroidPacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketGetter.java)
+
+||Processor|Consumer|Producer|
+|:-|:-|:-|:-|
+|Texture|[TextureFrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameProcessor.java)|[TextureFrameConsumer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameConsumer.java)|[TextureFrameProducer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameProducer.java)|
+||↑|↑|↑|
+||[FrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/FrameProcessor.java)||[ExternalTextureConverter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/ExternalTextureConverter.java)|
+|Audio|[AudioDataProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/AudioDataProcessor.java)|[AudioDataConsumer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/AudioDataConsumer.java)|[AudioDataProducer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/AudioDataProducer.java)|
+||↑|↑|↑|
+||[FrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/FrameProcessor.java)||[MicrophoneHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/MicrophoneHelper.java)|
+
+#### Texture
+
+- [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
+- Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
+
+#### Audio
 
 ## Related Technology
 
