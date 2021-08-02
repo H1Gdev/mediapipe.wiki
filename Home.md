@@ -177,6 +177,7 @@ index 95da437..ef3852d 100644
   - [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
   - Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
 - Audio
+  - use [AudioRecord](https://developer.android.com/reference/android/media/AudioRecord)
 
 ## Related Technology
 
