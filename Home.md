@@ -162,6 +162,8 @@ index 95da437..ef3852d 100644
     - cannot get `enum`(C) value as `int`(Java)
   - [AndroidPacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketGetter.java)
 
+#### Texture and Audio
+
 ||Processor|Consumer|Producer|
 |:-|:-|:-|:-|
 |Texture|[TextureFrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameProcessor.java)|[TextureFrameConsumer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameConsumer.java)|[TextureFrameProducer](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/TextureFrameProducer.java)|
@@ -171,12 +173,10 @@ index 95da437..ef3852d 100644
 ||↑|↑|↑|
 ||[FrameProcessor](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/FrameProcessor.java)||[MicrophoneHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/MicrophoneHelper.java)|
 
-#### Texture
-
-- [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
-- Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
-
-#### Audio
+- Texture
+  - [CameraXPreviewHelper](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/components/CameraXPreviewHelper.java) (use [CameraX](https://developer.android.com/training/camerax))
+  - Timestamp **[us]** (get from [SurfaceTexture](https://developer.android.com/reference/android/graphics/SurfaceTexture#getTimestamp()) **[ns]**)
+- Audio
 
 ## Related Technology
 
