@@ -141,7 +141,7 @@ index 95da437..ef3852d 100644
 
 - [ImageFrame](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/image_frame.h)
 - [GpuBuffer](https://github.com/google/mediapipe/blob/master/mediapipe/gpu/gpu_buffer.h)
-- [Matrix](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/matrix.h)
+- [Matrix](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/matrix.h) (powered by [Eigen](https://eigen.tuxfamily.org))
 
 - [Detection](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/detection.proto)
 - [Classification](https://github.com/google/mediapipe/blob/master/mediapipe/framework/formats/classification.proto)
