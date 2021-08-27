@@ -161,8 +161,7 @@ index 95da437..ef3852d 100644
   - [PacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/PacketGetter.java)
     - cannot get `enum`(C) value as `int`(Java)
   - [AndroidPacketGetter](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketGetter.java)
-  - [AndroidPacketCreator](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketCreator.java)
-    - inherit [PacketCreator](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/PacketCreator.java)
+  - [AndroidPacketCreator](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/AndroidPacketCreator.java) (inherit [PacketCreator](https://github.com/google/mediapipe/blob/master/mediapipe/java/com/google/mediapipe/framework/PacketCreator.java))
 
 #### Texture and Audio
 
